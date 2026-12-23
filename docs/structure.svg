@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 846" width="760" height="846" role="img" aria-label="播放器结构图：存储卡里的图片、音乐和字幕怎么走到显示器">
+<style>
+text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif;fill:#1f2328}
+.t{font-size:17px;font-weight:600}.m{font-size:13px;font-family:Consolas,Menlo,monospace;fill:#4b5563}.n{font-size:14px;fill:#374151}
+.own{fill:#dbeafe;stroke:#2563eb;stroke-width:1.5}.ven{fill:#e5e7eb;stroke:#6b7280;stroke-width:1.5;stroke-dasharray:6 4}
+.dev{fill:#fff;stroke:#1f2328;stroke-width:2}.l{fill:none;stroke:#374151;stroke-width:2}
+</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+<rect x="1" y="1" width="758" height="844" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect class="own" x="24" y="22" width="22" height="16" rx="3"/>
+<text class="n" x="54" y="35" text-anchor="start">仓库里的代码</text>
+<rect class="ven" x="168" y="22" width="22" height="16" rx="3"/>
+<text class="n" x="198" y="35" text-anchor="start">安路提供，没有放进来</text>
+<rect class="dev" x="368" y="22" width="22" height="16" rx="3"/>
+<text class="n" x="398" y="35" text-anchor="start">外部设备</text>
+<rect class="dev" x="24" y="62" width="157" height="60" rx="8"/>
+<text class="t" x="102.5" y="98.0" text-anchor="middle">存储卡</text>
+<rect class="own" x="209" y="62" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="88" text-anchor="middle">读卡</text>
+<text class="m" x="287.5" y="109" text-anchor="middle">sd_host</text>
+<rect class="own" x="394" y="62" width="342" height="60" rx="8"/>
+<text class="t" x="565.0" y="88" text-anchor="middle">四家排队读，音乐优先</text>
+<text class="m" x="565.0" y="109" text-anchor="middle">sd_arb</text>
+<path class="l" d="M181 92L207 92" marker-end="url(#a)"/>
+<path class="l" d="M366 92L392 92" marker-end="url(#a)"/>
+<path class="l" d="M565.0 122L565.0 142"/>
+<path class="l" d="M102.5 142L657.5 142"/>
+<path class="l" d="M102.5 142L102.5 162" marker-end="url(#a)"/>
+<path class="l" d="M287.5 142L287.5 162" marker-end="url(#a)"/>
+<path class="l" d="M472.5 142L472.5 162" marker-end="url(#a)"/>
+<path class="l" d="M657.5 142L657.5 162" marker-end="url(#a)"/>
+<rect class="own" x="24" y="164" width="157" height="60" rx="8"/>
+<text class="t" x="102.5" y="190" text-anchor="middle">读音乐</text>
+<text class="m" x="102.5" y="211" text-anchor="middle">wav_player</text>
+<rect class="own" x="209" y="164" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="190" text-anchor="middle">找文件</text>
+<text class="m" x="287.5" y="211" text-anchor="middle">fat32_read</text>
+<rect class="own" x="394" y="164" width="157" height="60" rx="8"/>
+<text class="t" x="472.5" y="190" text-anchor="middle">读图片</text>
+<text class="m" x="472.5" y="211" text-anchor="middle">bmp_loader</text>
+<rect class="own" x="579" y="164" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="190" text-anchor="middle">读字幕</text>
+<text class="m" x="657.5" y="211" text-anchor="middle">txt_reader</text>
+<text class="n" x="287.5" y="244" text-anchor="middle">把位置告诉另外三家</text>
+<rect class="own" x="24" y="262" width="157" height="60" rx="8"/>
+<text class="t" x="102.5" y="288" text-anchor="middle">调音量</text>
+<text class="m" x="102.5" y="309" text-anchor="middle">audio_vol</text>
+<rect class="ven" x="209" y="262" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="288" text-anchor="middle">内存</text>
+<text class="m" x="287.5" y="309" text-anchor="middle">sdram</text>
+<rect class="own" x="394" y="262" width="157" height="60" rx="8"/>
+<text class="t" x="472.5" y="288" text-anchor="middle">缓存画面和转场</text>
+<text class="m" x="472.5" y="309" text-anchor="middle">frame_store</text>
+<rect class="own" x="579" y="262" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="288" text-anchor="middle">逐字送进字幕层</text>
+<text class="m" x="657.5" y="309" text-anchor="middle">txt_inserter</text>
+<path class="l" d="M368 292L392 292" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect class="own" x="24" y="360" width="157" height="60" rx="8"/>
+<text class="t" x="102.5" y="386" text-anchor="middle">配声音时钟</text>
+<text class="m" x="102.5" y="407" text-anchor="middle">audio_top</text>
+<rect class="own" x="209" y="360" width="157" height="60" rx="8"/>
+<text class="t" x="287.5" y="386" text-anchor="middle">画菜单和波形</text>
+<text class="m" x="287.5" y="407" text-anchor="middle">osd_overlay</text>
+<rect class="own" x="394" y="360" width="157" height="60" rx="8"/>
+<text class="t" x="472.5" y="386" text-anchor="middle">调对比度、亮度</text>
+<text class="m" x="472.5" y="407" text-anchor="middle">video_adj</text>
+<rect class="own" x="579" y="360" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="386" text-anchor="middle">画字幕</text>
+<text class="m" x="657.5" y="407" text-anchor="middle">osd_text</text>
+<path class="l" d="M181 390L207 390" marker-end="url(#a)"/>
+<path class="l" d="M102.5 224L102.5 260" marker-end="url(#a)"/>
+<path class="l" d="M102.5 322L102.5 358" marker-end="url(#a)"/>
+<path class="l" d="M472.5 224L472.5 260" marker-end="url(#a)"/>
+<path class="l" d="M472.5 322L472.5 358" marker-end="url(#a)"/>
+<path class="l" d="M657.5 224L657.5 260" marker-end="url(#a)"/>
+<path class="l" d="M657.5 322L657.5 358" marker-end="url(#a)"/>
+<rect class="own" x="209" y="458" width="527" height="60" rx="8"/>
+<text class="t" x="472.5" y="484" text-anchor="middle">把画面、菜单、字幕叠在一起，再叠时间和参数</text>
+<text class="m" x="472.5" y="505" text-anchor="middle">layer_mix、ts_writer、param_writer</text>
+<path class="l" d="M287.5 420L287.5 456" marker-end="url(#a)"/>
+<path class="l" d="M472.5 420L472.5 456" marker-end="url(#a)"/>
+<path class="l" d="M657.5 420L657.5 456" marker-end="url(#a)"/>
+<rect class="ven" x="24" y="556" width="527" height="60" rx="8"/>
+<text class="t" x="287.5" y="582" text-anchor="middle">高清视频发送</text>
+<text class="m" x="287.5" y="603" text-anchor="middle">640×480，画面和声音一起送出</text>
+<path class="l" d="M102.5 420L102.5 554" marker-end="url(#a)"/>
+<path class="l" d="M472.5 518L472.5 554" marker-end="url(#a)"/>
+<rect class="dev" x="579" y="556" width="157" height="60" rx="8"/>
+<text class="t" x="657.5" y="592.0" text-anchor="middle">显示器</text>
+<path class="l" d="M551 586L577 586" marker-end="url(#a)"/>
+<path d="M24 640H736" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text class="n" x="24" y="666" text-anchor="start">另外还有四块，负责控制和状态：</text>
+<rect class="own" x="24" y="684" width="342" height="60" rx="8"/>
+<text class="t" x="195.0" y="710" text-anchor="middle">按键和拨码：切图、调参数、开关菜单</text>
+<text class="m" x="195.0" y="731" text-anchor="middle">ui_ctrl、page_ctrl</text>
+<rect class="own" x="394" y="684" width="342" height="60" rx="8"/>
+<text class="t" x="565.0" y="710" text-anchor="middle">断电后还记得参数和状态</text>
+<text class="m" x="565.0" y="731" text-anchor="middle">state_codec、flash_state、spi_flash</text>
+<rect class="own" x="24" y="760" width="342" height="60" rx="8"/>
+<text class="t" x="195.0" y="786" text-anchor="middle">空闲约 5 秒，重读预先读好的图</text>
+<text class="m" x="195.0" y="807" text-anchor="middle">refetch_timer</text>
+<rect class="own" x="394" y="760" width="342" height="60" rx="8"/>
+<text class="t" x="565.0" y="786" text-anchor="middle">数码管和指示灯显示工作状态</text>
+<text class="m" x="565.0" y="807" text-anchor="middle">board_status</text>
+</svg>
