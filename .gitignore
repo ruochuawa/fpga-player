@@ -1,0 +1,5 @@
+sim/work/
+sim/*.log
+sim/*.dat
+sim/transcript
+sim/vsim.wlf
