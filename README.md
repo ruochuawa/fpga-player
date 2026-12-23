@@ -16,9 +16,11 @@
 - 每张图的显示参数和当前状态断电后还记得
 - 开发板的数码管和指示灯显示工作状态，不接显示器也能查问题
 
+<p>
 <img src="docs/screen-slide.webp" width="260" alt="极光图片正往左滑走，下一张湖面图片从右边进来">
 <img src="docs/screen-subtitle.webp" width="260" alt="扶梯图片上叠着黄色字幕，底部是蓝色波形">
 <img src="docs/screen-animation.webp" width="260" alt="绿色字符雨动图，上面叠着字幕和波形">
+</p>
 
 依次是：切图时的滑动转场、字幕和音乐波形、逐帧动图。这几张和上面的实物图都截自队友制作的演示视频；屏幕是斜着拍的，三张小图裁剪后拉正过。
 
